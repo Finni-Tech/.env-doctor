@@ -1,0 +1,6 @@
+- id: env-doctor-secrets
+  name: env-doctor secret scanner
+  description: Prevents committing .env files and leaked secrets
+  entry: python3 env_doctor.py --scan-staged
+  language: system
+  pass_filenames: false
